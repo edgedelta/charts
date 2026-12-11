@@ -45,6 +45,16 @@ entries:
     version: 0.1.0
   edgedelta:
   - apiVersion: v2
+    appVersion: v2.29.0
+    created: "2026-12-11T10:21:26.360699727Z"
+    description: Edge Delta Agent Chart for Kubernetes
+    digest: ce785059083967b5f461b4212c7e74a0854928cba160352b85b49776f27eabd2
+    name: edgedelta
+    type: application
+    urls:
+    - https://github.com/edgedelta/charts/releases/download/edgedelta-2.29.0/edgedelta-2.29.0.tgz
+    version: 2.29.0
+  - apiVersion: v2
     appVersion: v2.28.0
     created: "2026-11-06T22:27:33.947202415Z"
     description: Edge Delta Agent Chart for Kubernetes
@@ -1056,6 +1066,16 @@ entries:
     version: 0.1.64
   edgedelta-coordinator:
   - apiVersion: v2
+    appVersion: v2.29.0
+    created: "2026-12-11T10:21:26.599796045Z"
+    description: Edge Delta Coordinator Agent Chart for Kubernetes
+    digest: d0c8369b84bb54ba892fb179d8cbb87bcebcb9d55bf7a76c7541b925207dfc26
+    name: edgedelta-coordinator
+    type: application
+    urls:
+    - https://github.com/edgedelta/charts/releases/download/edgedelta-coordinator-2.29.0/edgedelta-coordinator-2.29.0.tgz
+    version: 2.29.0
+  - apiVersion: v2
     appVersion: v2.28.0
     created: "2026-11-06T22:27:34.215935061Z"
     description: Edge Delta Coordinator Agent Chart for Kubernetes
@@ -1397,6 +1417,16 @@ entries:
     version: 1.35.0
   edgedelta-gateway:
   - apiVersion: v2
+    appVersion: v2.29.0
+    created: "2026-12-11T10:21:26.845681633Z"
+    description: Edge Delta Gateway Agent Chart for Kubernetes
+    digest: c4b75c15a0cbd0abfd958652454ba2cc722f36ce7b82a6caed0ec6d90bf6fbdc
+    name: edgedelta-gateway
+    type: application
+    urls:
+    - https://github.com/edgedelta/charts/releases/download/edgedelta-gateway-2.29.0/edgedelta-gateway-2.29.0.tgz
+    version: 2.29.0
+  - apiVersion: v2
     appVersion: v2.28.0
     created: "2026-11-06T22:27:34.486967145Z"
     description: Edge Delta Gateway Agent Chart for Kubernetes
@@ -1736,4 +1766,4 @@ entries:
     urls:
     - https://github.com/edgedelta/charts/releases/download/edgedelta-gateway-1.35.0/edgedelta-gateway-1.35.0.tgz
     version: 1.35.0
-generated: "2026-11-24T11:25:20.432629441Z"
+generated: "2026-12-11T10:21:26.846182038Z"
