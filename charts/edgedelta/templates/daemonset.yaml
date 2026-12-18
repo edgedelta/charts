@@ -560,7 +560,7 @@ metadata:
     kubernetes.io/cluster-service: "true"
 spec:
   selector:
-    {{- include "edgedelta.labels" . | nindent 4 }}
+    {{- include "edgedelta.selectorLabels" . | nindent 4 }}
     edgedelta/agent-type: processor
   ports:
   - port: {{ .Values.httpRecorderProps.port }}

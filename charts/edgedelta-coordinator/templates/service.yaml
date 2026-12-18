@@ -9,7 +9,7 @@ metadata:
     edgedelta/service-type: "coordinator"
 spec:
   selector:
-    {{- include "edgedelta.labels" . | nindent 4 }}
+    {{- include "edgedelta.selectorLabels" . | nindent 4 }}
     {{- if .Values.labels }}
       {{- toYaml .Values.labels | nindent 4 }}
     {{- end }}
